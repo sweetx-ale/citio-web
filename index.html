@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Mundo Submarino | Campus Texcoco</title>
+    <!-- Fuentes y estilos externos -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- PORTADA (principal) -->
+    <section id="portada" class="hero">
+        <div class="hero-content">
+            <h1><i class="fas fa-fish"></i> Vida Submarina</h1>
+            <div class="campus">
+                <i class="fas fa-map-marker-alt"></i> Campus: Texcoco
+            </div>
+            <div class="integrantes">
+                <span><i class="fas fa-user"></i> Alejandra Zarina López Ponce</span>
+                <span><i class="fas fa-user"></i> Ana Sofia López Gaviño</span>
+                <span><i class="fas fa-user"></i> Elizabeth Merari Ruiz Gonzales</span>
+                <span><i class="fas fa-user"></i> Jesus Sebastian Gallegos Ramirez</span>
+                <span><i class="fas fa-user"></i> Marbella Perez Negron Quintero</span>
+            </div>
+            <div class="btn-group">
+                <button id="btnMarquesina" class="btn btn-primary"><i class="fas fa-ticket-alt"></i> Explorar Marquesina</button>
+                <button id="btnCarrusel" class="btn btn-outline"><i class="fas fa-images"></i> Ver Carrusel Oceánico</button>
+            </div>
+            <p style="margin-top: 2rem; font-size: 0.9rem; opacity: 0.8;"><i class="fas fa-water"></i> Sumérgete en el océano de conocimiento</p>
+        </div>
+    </section>
+
+    <!-- SECCIÓN MARQUESINA (oculta inicialmente) -->
+    <div id="marquesinaSection" class="container section-hidden">
+        <div class="marquee-section">
+            <div class="marquee-title">
+                <i class="fas fa-scroll"></i> Datos fascinantes del mundo submarino
+            </div>
+            <div class="marquee-container">
+                <div class="marquee-content" id="marqueeText"></div>
+            </div>
+        </div>
+        <div class="back-button">
+            <button id="backFromMarquee" class="btn btn-back"><i class="fas fa-arrow-left"></i> Volver a la portada</button>
+        </div>
+    </div>
+
+    <!-- SECCIÓN CARRUSEL (oculta inicialmente) -->
+    <div id="carruselSection" class="container section-hidden">
+        <div class="carousel-section">
+            <div class="carousel-title">
+                <i class="fas fa-school-fish"></i> Galería Submarina
+            </div>
+            <div class="carousel-wrapper">
+                <button class="carousel-btn btn-left" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <div class="carousel-track-container">
+                    <div class="carousel-track" id="carouselTrack"></div>
+                </div>
+                <button class="carousel-btn btn-right" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="dots-container" id="dotsContainer"></div>
+        </div>
+        <div class="back-button">
+            <button id="backFromCarousel" class="btn btn-back"><i class="fas fa-arrow-left"></i> Volver a la portada</button>
+        </div>
+    </div>
+
+    <footer>
+        <i class="fas fa-dolphin"></i> Conservación marina · Inspiración para proteger nuestros océanos
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
